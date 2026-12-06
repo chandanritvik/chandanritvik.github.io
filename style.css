@@ -243,3 +243,7 @@ h2 {
   .timeline { padding-left: 18px; }
   .role::before { left: -25px; }
 }
+
+/* multiple links per card */
+.card .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 16px; }
+.card .links .link { margin-top: 0; }
