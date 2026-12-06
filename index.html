@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chandan Ritvik — Software Engineer</title>
-  <meta name="description" content="Selected work in information retrieval, NLP, backend systems and mobile games.">
+  <title>Chandan Ritvik — Backend &amp; Distributed Systems Engineer</title>
+  <meta name="description" content="Backend and distributed-systems engineer. Java/Spring Boot microservices, REST APIs, and side projects in information retrieval, NLP and games.">
   <meta name="theme-color" content="#0b0d12">
-  <meta property="og:title" content="Chandan Ritvik — Software Engineer">
-  <meta property="og:description" content="Selected work in information retrieval, NLP, backend systems and mobile games.">
+  <meta property="og:title" content="Chandan Ritvik — Backend &amp; Distributed Systems Engineer">
+  <meta property="og:description" content="Backend and distributed-systems engineer. Java/Spring Boot microservices, REST APIs, and side projects in information retrieval, NLP and games.">
   <meta property="og:image" content="assets/factory-game.png">
   <link rel="me" href="https://github.com/chandanritvik">
   <link rel="me" href="https://www.linkedin.com/in/chandanritvik/">
@@ -17,7 +17,17 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Chandan Ritvik",
+    "jobTitle": "Software Engineer 2",
     "url": "https://chandanritvik.github.io/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bengaluru",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Indian Institute of Technology, Kharagpur"
+    },
     "sameAs": [
       "https://github.com/chandanritvik",
       "https://www.linkedin.com/in/chandanritvik/"
@@ -29,6 +39,7 @@
   <header class="wrap header">
     <a class="brand" href="#top" aria-label="Home">CR</a>
     <nav aria-label="Primary">
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
       <a href="https://github.com/chandanritvik" rel="noopener">GitHub</a>
@@ -38,16 +49,73 @@
 
   <main class="wrap">
     <section class="hero">
-      <p class="eyebrow">Software engineer</p>
+      <p class="eyebrow">Software Engineer 2 · Ex-Cisco</p>
       <h1>Chandan Ritvik</h1>
       <p class="lede">
-        I build small, correct systems — information retrieval, NLP pipelines,
-        backend apps, and the occasional mobile game.
+        Backend and distributed-systems engineer. I build Java/Spring Boot
+        microservices, REST APIs and network-management platforms — with side
+        projects in information retrieval, NLP and games.
       </p>
+      <p class="meta">Bengaluru, India · B.Tech CSE, IIT Kharagpur ’21</p>
       <p class="cta">
-        <a class="button" href="#projects">See projects</a>
+        <a class="button" href="#experience">Experience</a>
+        <a class="ghost" href="#projects">Projects →</a>
         <a class="ghost" href="https://github.com/chandanritvik" rel="noopener">GitHub →</a>
         <a class="ghost" href="https://www.linkedin.com/in/chandanritvik/" rel="me noopener">LinkedIn →</a>
+      </p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="timeline">
+        <article class="role">
+          <div class="role-head">
+            <h3>Software Engineer 2 — Cisco</h3>
+            <span class="when">Aug 2021 – Jun 2025</span>
+          </div>
+          <p class="role-meta">Bengaluru, India · On-site</p>
+          <p>
+            Built Java/Spring Boot microservices and REST APIs for distributed
+            network-management systems across vManage SD-WAN and DNA Center.
+            Worked on telemetry processing, concurrency optimisation and system
+            performance tuning.
+          </p>
+          <ul class="tags">
+            <li>Java</li><li>Spring Boot</li><li>REST APIs</li>
+            <li>Distributed systems</li><li>Telemetry</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <div class="role-head">
+            <h3>Software Engineering Intern — Cisco</h3>
+            <span class="when">May – Jun 2020</span>
+          </div>
+          <p class="role-meta">Bengaluru, India · Remote</p>
+          <p>Summer internship working with Python tooling and Git.</p>
+        </article>
+
+        <article class="role">
+          <div class="role-head">
+            <h3>Full-stack Developer — Picanva</h3>
+            <span class="when">Jun 2019</span>
+          </div>
+          <p>Short full-stack internship.</p>
+        </article>
+      </div>
+
+      <div class="callout">
+        <h3>Education</h3>
+        <p>
+          <strong>B.Tech, Computer Science</strong> — Indian Institute of
+          Technology, Kharagpur, 2016–2021.
+        </p>
+      </div>
+
+      <p class="note">
+        Currently on a career break (since July 2025), open to backend and
+        distributed-systems roles in Bengaluru.
       </p>
     </section>
 
@@ -59,12 +127,26 @@
           <div class="body">
             <h3>Cranfield IR</h3>
             <p>
-              A from-scratch information-retrieval system on the Cranfield test
-              collection: inverted index, Boolean queries, three TF-IDF rankers,
-              and MAP / P@k / nDCG evaluation. Metrics cross-checked against TREC.
+              A from-scratch information-retrieval system: inverted index,
+              Boolean queries, three TF-IDF rankers, and MAP / P@k / nDCG
+              evaluation cross-checked against TREC.
             </p>
             <ul class="tags"><li>Python</li><li>IR</li><li>TF-IDF</li></ul>
             <a class="link" href="https://github.com/chandanritvik/cranfield-ir" rel="noopener">Code →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/sentiment.png" alt="Model comparison figure from the sentiment analysis project" loading="lazy">
+          <div class="body">
+            <h3>Sentiment Analysis</h3>
+            <p>
+              Binary and aspect-level sentiment on ~22k clothing reviews, with a
+              leak-free evaluation: macro-F1, PR-AUC, calibration and bootstrap
+              confidence intervals.
+            </p>
+            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>NLP</li></ul>
+            <a class="link" href="https://github.com/chandanritvik/Sentiment-Analysis" rel="noopener">Code →</a>
           </div>
         </article>
 
@@ -119,27 +201,20 @@
           </div>
         </article>
 
-        <article class="card">
-          <div class="body">
-            <h3>COVID tweet classifier</h3>
-            <p>
-              Hate-speech classification of COVID-19 tweets, comparing TF-IDF with
-              Random Forest, SpaCy vectors with an SVM, and FastText.
-            </p>
-            <ul class="tags"><li>NLP</li><li>scikit-learn</li><li>Python</li></ul>
-            <a class="link" href="https://github.com/chandanritvik/covid-tweet-hate-speech" rel="noopener">Code →</a>
-          </div>
-        </article>
-
       </div>
     </section>
 
     <section id="about">
       <h2>About</h2>
       <p>
-        I studied Computer Science at IIT Kharagpur. I like software that is
-        small, correct and easy to explain — retrieval systems, text pipelines,
-        backend services, and games built from simple parts.
+        I spent nearly four years at Cisco Systems building backend services and
+        distributed network-management systems, and I won Cisco's 2024 hackathon
+        in Catalyst Engineering. I studied Computer Science at IIT Kharagpur.
+      </p>
+      <p>
+        I like software that is small, correct and easy to explain — retrieval
+        systems, text pipelines, backend services, and games built from simple
+        parts.
       </p>
       <p>
         Most of my public work lives on

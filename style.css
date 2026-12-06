@@ -178,3 +178,68 @@ h2 {
   html { scroll-behavior: auto; }
   .card { transition: none; }
 }
+
+/* --- experience / profile additions --- */
+.meta { color: var(--muted); margin: 10px 0 0; font-size: 0.98rem; }
+
+.timeline {
+  border-left: 2px solid var(--line);
+  padding-left: 24px;
+  display: grid;
+  gap: 26px;
+  margin: 10px 0 26px;
+}
+
+.role { position: relative; }
+
+.role::before {
+  content: "";
+  position: absolute;
+  left: -31px;
+  top: 7px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.role-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.role h3 { margin: 0; font-size: 1.05rem; }
+.when { color: var(--muted); font-size: 13px; white-space: nowrap; }
+.role-meta { color: var(--accent-2); font-size: 13px; margin: 3px 0 10px; }
+.role p { color: var(--muted); margin: 0 0 12px; }
+.role .tags { margin-bottom: 0; }
+
+.callout {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin: 4px 0 18px;
+}
+.callout h3 { margin: 0 0 6px; font-size: 1rem; }
+.callout p { margin: 0; color: var(--muted); }
+.callout strong { color: var(--text); }
+
+.note {
+  color: var(--muted);
+  font-size: 14px;
+  border-left: 2px solid var(--accent);
+  padding-left: 12px;
+  margin: 0 0 10px;
+}
+
+@media (max-width: 620px) {
+  .header nav { gap: 12px; font-size: 14px; flex-wrap: wrap; }
+  .header nav a:nth-last-child(-n+2) { display: none; }
+  .timeline { padding-left: 18px; }
+  .role::before { left: -25px; }
+}
