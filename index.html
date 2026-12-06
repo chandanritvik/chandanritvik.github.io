@@ -1,13 +1,139 @@
-<html>
- <title>Assignment</title>
-  <body>
-   <h2 style="text-align:center;">My Profile</h2>
-   <a href="https://www.facebook.com/chandan.gurram"><img src="My Profile Pic.jpg" height="200px"></a>
-   <ul>
-    <li>Played and came second in interschool football tournament</li>
-    <li>Got into my favourite branch in IIT KGP</li>
-    <li>developed a positive attitude in life</li>
-   </ul>
-   <p> I love to dance and i like playing football. I am deeply interested in philosophy</p>
-  </body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chandan Ritvik — Software Engineer</title>
+  <meta name="description" content="Selected work in information retrieval, NLP, backend systems and mobile games.">
+  <meta name="theme-color" content="#0b0d12">
+  <meta property="og:title" content="Chandan Ritvik — Software Engineer">
+  <meta property="og:description" content="Selected work in information retrieval, NLP, backend systems and mobile games.">
+  <meta property="og:image" content="assets/factory-game.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="wrap header">
+    <a class="brand" href="#top" aria-label="Home">CR</a>
+    <nav aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/chandanritvik" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Software engineer</p>
+      <h1>Chandan Ritvik</h1>
+      <p class="lede">
+        I build small, correct systems — information retrieval, NLP pipelines,
+        backend apps, and the occasional mobile game.
+      </p>
+      <p class="cta">
+        <a class="button" href="#projects">See projects</a>
+        <a class="ghost" href="https://github.com/chandanritvik" rel="noopener">GitHub →</a>
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="body">
+            <h3>Cranfield IR</h3>
+            <p>
+              A from-scratch information-retrieval system on the Cranfield test
+              collection: inverted index, Boolean queries, three TF-IDF rankers,
+              and MAP / P@k / nDCG evaluation. Metrics cross-checked against TREC.
+            </p>
+            <ul class="tags"><li>Python</li><li>IR</li><li>TF-IDF</li></ul>
+            <a class="link" href="https://github.com/chandanritvik/cranfield-ir" rel="noopener">Code →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/factory-game.png" alt="Factory Game running on an Android phone" loading="lazy">
+          <div class="body">
+            <h3>Factory Game</h3>
+            <p>
+              A low-poly 3D factory-automation game for Android. Mine ore, route
+              conveyor belts, and run furnaces, assemblers and a power grid.
+            </p>
+            <ul class="tags"><li>Godot</li><li>GDScript</li><li>Android</li></ul>
+            <a class="link" href="https://github.com/chandanritvik/factory-game" rel="noopener">Code →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/moviepedia.png" alt="Moviepedia home screen with a watchlist and favourites" loading="lazy">
+          <div class="body">
+            <h3>Moviepedia</h3>
+            <p>
+              A movie and watchlist web app in PHP + MySQL, rebuilt with prepared
+              statements, bcrypt passwords and environment-based configuration.
+            </p>
+            <ul class="tags"><li>PHP</li><li>MySQL</li><li>PDO</li></ul>
+            <a class="link" href="https://github.com/chandanritvik/moviepedia" rel="noopener">Code →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <h3>MEXC signed request</h3>
+            <p>
+              A dependency-free Python library that implements MEXC's request
+              signing: it builds the signed JSON body and authentication headers.
+            </p>
+            <ul class="tags"><li>Python</li><li>C</li><li>API</li></ul>
+            <a class="link" href="https://github.com/chandanritvik/mexc-signed-request" rel="noopener">Code →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/kmeans.png" alt="Elbow plot from the K-means project" loading="lazy">
+          <div class="body">
+            <h3>Breast-cancer K-means</h3>
+            <p>
+              K-means on the Wisconsin breast cancer dataset, reproduced end to
+              end with elbow and silhouette analysis and a 96% cluster accuracy.
+            </p>
+            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>ML</li></ul>
+            <a class="link" href="https://github.com/chandanritvik/breast-cancer-kmeans" rel="noopener">Code →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <h3>COVID tweet classifier</h3>
+            <p>
+              Hate-speech classification of COVID-19 tweets, comparing TF-IDF with
+              Random Forest, SpaCy vectors with an SVM, and FastText.
+            </p>
+            <ul class="tags"><li>NLP</li><li>scikit-learn</li><li>Python</li></ul>
+            <a class="link" href="https://github.com/chandanritvik/covid-tweet-hate-speech" rel="noopener">Code →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I studied Computer Science at IIT Kharagpur. I like software that is
+        small, correct and easy to explain — retrieval systems, text pipelines,
+        backend services, and games built from simple parts.
+      </p>
+      <p>
+        Most of my public work lives on
+        <a href="https://github.com/chandanritvik" rel="noopener">GitHub</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© 2026 Chandan Ritvik · Built with plain HTML and CSS.</p>
+  </footer>
+</body>
 </html>
